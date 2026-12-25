@@ -26,7 +26,7 @@ reqwest = { version = "0.12", default-features = false, features = ["rustls-tls"
 # 验证 yt-dlp 官方发布的 SHA2-256SUMS.sig（OpenPGP 签名），MIT OR Apache-2.0
 # WHY: The crates.io release still requires rsa 0.9. Return to a registry version when it supports rsa 0.10.
 pgp = { git = "https://github.com/rpgp/rpgp", rev = "a7455381b482479075062794969032d2480b917e", default-features = false }
-sha2 = "0.10"
+sha2 = "0.11"
 rusqlite = { version = "0.42", features = ["bundled", "fallible_uint"] }
 axum = { version = "0.8", optional = true }
 url = "2"
